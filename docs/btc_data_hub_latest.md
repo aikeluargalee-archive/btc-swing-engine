@@ -1,7 +1,7 @@
 # TAB [D: DATA HUB] | CONSOLIDATED DATA-ONLY TELEMETRY REPORT
-**Retrieval Time (UTC):** `2026-11-29 13:11:46 UTC`  |  **Retrieval Time (SGT):** `2026-11-29 21:11:46 SGT (UTC+8)`
-**Spot Price (BTCUSDT):** `$58,900.00`  |  **Coverage:** `OK=65/71 | UNAVAILABLE=4 | STALE=1 (Genuine=0, Expected_Headless_WS_Offline=1) | PROXY/STATIC=1`
-**24H Range:** `$58,237.00 - $59,711.08`  |  **Returns (24H / 7D / 30D):** `-0.34% / -3.87% / -23.87%`
+**Retrieval Time (UTC):** `2026-11-29 14:44:33 UTC`  |  **Retrieval Time (SGT):** `2026-11-29 22:44:33 SGT (UTC+8)`
+**Spot Price (BTCUSDT):** `$60,040.46`  |  **Coverage:** `OK=65/71 | UNAVAILABLE=4 | STALE=1 (Genuine=0, Expected_Headless_WS_Offline=1) | PROXY/STATIC=1`
+**24H Range:** `$58,237.00 - $60,189.81`  |  **Returns (24H / 7D / 30D):** `+1.21% / -2.01% / -22.40%`
 **Archive (SQLite):** `80 closed-4H snapshots (Last: 2026-11-29 12:00:00 UTC)`
 
 ## 0. BIDIRECTIONAL REGIME ROUTER (GATE 0 — DUAL-INVENTORY SPOT WORKSTATION)
@@ -14,7 +14,7 @@
 | Closed 4H Market Structure (`7A`) | `UPTREND (HH/HL)` | `UPTREND / DOWNTREND / MIXED (500 closed 4H bars)` |
 | 4H Downside BOS Status (`7A`) | `NO (BOS Up > $61,622.38 (11-27 04:00))` | `YES if latest closed 4H BOS is BOS Down else NO` |
 | Upcoming Macro Event Caution (`7C`) | `CLEAR (>24h / NONE)` | `CAUTION (<24h USD high-impact event) else CLEAR` |
-| Timestamp & Candle Closed Status | `2026-11-29 13:11:46 UTC | 2026-11-29 21:11:46 SGT (UTC+8) · Closed-Candle Inputs Only` | `Strict closed-bar verification gate` |
+| Timestamp & Candle Closed Status | `2026-11-29 14:44:33 UTC | 2026-11-29 22:44:33 SGT (UTC+8) · Closed-Candle Inputs Only` | `Strict closed-bar verification gate` |
 
 **BIDIRECTIONAL REGIME ROUTER STATUS:**
 - **Active Route:** `TRANSITIONAL_RANGE`
@@ -26,16 +26,16 @@
 ## 1. PRICE, TREND & MARKET STRUCTURE
 | Metric | Value | Source Tabs | Status |
 |---|---|---|---|
-| Binance Spot / Perp ($) | `$58,900.00 / $58,868.10` | `All Tabs` | `OK` |
-| Coinbase Spot ($) | `$58,838.71` | `1,11,15,17` | `OK` |
+| Binance Spot / Perp ($) | `$60,040.46 / $60,019.70` | `All Tabs` | `OK` |
+| Coinbase Spot ($) | `$59,961.95` | `1,11,15,17` | `OK` |
 | 1D SMA 200 / Slope | `$71,765.34 (-0.73%)` | `0,2,3,11,15,18` | `OK` |
-| 1D SMA 50 / EMA 50 | `$73,879.54 / $70,188.03` | `0,2,4,15,18,20` | `OK` |
-| 1D EMA 21 / 1W EMA 50 | `$64,180.57 / $77,712.30` | `3,18` | `OK` |
+| 1D SMA 50 / EMA 50 | `$73,879.54 / $70,232.75` | `0,2,4,15,18,20` | `OK` |
+| 1D EMA 21 / 1W EMA 50 | `$64,284.24 / $77,712.30` | `3,18` | `OK` |
 | 4H EMA 50 / EMA 200 | `$60,692.86 / $67,841.62` | `7,13,18,20` | `OK` |
-| Grok EMA 9/21 & 1H SMA200 | `9:$58,992.65 · 21:$59,179.96 · 1H:$60,187.87` | `5,15` | `OK` |
-| Daily / Weekly VWAP (Z) | `D:$59,008.21 (-0.31σ) | W:$60,450.91` | `4,11,15` | `OK` |
-| RSI(14) 1D / 4H & 4H ROC12 | `1D:24.8 · 4H:39.2 · ROC:-4.17%` | `3,7,20` | `OK` |
-| ADX(14) 1D/4H & ATR(14) 1D/4H/1H | `ADX 1D:50.4 4H:20.6 | ATR:$2,883.37/$810.52/$333.56` | `0,1,2,8,13,18,20` | `OK` |
+| Grok EMA 9/21 & 1H SMA200 | `9:$59,326.75 · 21:$59,322.51 · 1H:$60,201.63` | `5,15` | `OK` |
+| Daily / Weekly VWAP (Z) | `D:$59,180.18 (+2.06σ) | W:$60,432.63` | `4,11,15` | `OK` |
+| RSI(14) 1D / 4H & 4H ROC12 | `1D:28.9 · 4H:39.2 · ROC:-4.17%` | `3,7,20` | `OK` |
+| ADX(14) 1D/4H & ATR(14) 1D/4H/1H | `ADX 1D:50.4 4H:19.4 | ATR:$2,883.37/$883.11/$430.63` | `0,1,2,8,13,18,20` | `OK` |
 | 4H ATR(14)% Pctile & RelVol(20) | `ATR%:1.48% (19th pct/120b) · RelVol:1.72x` | `0,1,2,20` | `OK` |
 | Macro 30D VAH / POC / VAL | `BIMODAL (Peaks: $64,796.15 & $59,800.16 — single VA UNAVAILABLE)` | `1,3,6,11,19` | `UNAVAILABLE` |
 | Structure (L20/H20, PW, Asia) | `4H:$55,130.00-$75,599.22 | PW:$55,130.00-$65,696.16 | Asia:$59,126.73-$59,647.05` | `0,8,11,19` | `OK` |
@@ -43,35 +43,35 @@
 ## 2. ORDER FLOW, FOOTPRINT & LIQUIDITY
 | Metric | Value | Source Tabs | Status |
 |---|---|---|---|
-| Spot/Perp CVD (15m / 1h) | `15m:-0.3/+72.1 | 1h:-170.2/-162.2 BTC` | `1,8,15` | `OK` |
-| Spot/Perp CVD (4h / 24h) | `4h:+6.7/-117.2 | 24h:-164.3/-869.7 BTC` | `0,1,15,16,17` | `OK` |
+| Spot/Perp CVD (15m / 1h) | `15m:+70.9/+846.5 | 1h:+53.4/+782.6 BTC` | `1,8,15` | `OK` |
+| Spot/Perp CVD (4h / 24h) | `4h:+86.5/+1871.9 | 24h:-139.5/+465.5 BTC` | `0,1,15,16,17` | `OK` |
 | Spot CVD Slopes (7D / 14D) | `7D:+1,939.8 BTC | 14D:-5,614.1 BTC` | `17` | `OK` |
-| Session / UTC-Day CVD | `Sess S:+0.0 P:+0.0 | Day S:-159.6 P:-1516.7` | `REST 15m` | `OK` |
+| Session / UTC-Day CVD | `Sess S:+0.0 P:+0.0 | Day S:-118.9 P:+36.5` | `REST 15m` | `OK` |
 | 24H Z-Scores (z_S / z_F / D) | `z_S:+0.09 · z_F:+0.18 · D:-0.09` | `1,19` | `OK` |
-| 15m Footprint Delta / Stack | `Δ:-0.3 BTC (Prev:+0.0) · Stacks:0` | `1,11` | `OK` |
-| Coinbase Premium ($ / % / Z) | `-61.3$ (-0.104%, Z=-0.19)` | `1,11,15` | `OK` |
-| Cross-Exch 24H Spot Vol (BN/CB) | `BN:11,065 · CB:4,065 · Tot:15,130 BTC` | `1,11,Macro` | `OK` |
-| L2 Depth ±1%/±2%, OBI & Spread | `1%:0.76x · 2%:1.52x · Spr:0.0017bps · OBI:-13.7%` | `16,Macro` | `OK` |
-| Tactical 7D / Session 24H VP | `7D:$61,529.88/$60,799.61/$59,095.64 | 24H:$59,625.09/$59,379.41/$58,888.05` | `1,11` | `OK` |
+| 15m Footprint Delta / Stack | `Δ:+70.9 BTC (Prev:+0.0) · Stacks:0` | `1,11` | `OK` |
+| Coinbase Premium ($ / % / Z) | `-78.5$ (-0.131%, Z=-1.95)` | `1,11,15` | `OK` |
+| Cross-Exch 24H Spot Vol (BN/CB) | `BN:13,505 · CB:4,998 · Tot:18,502 BTC` | `1,11,Macro` | `OK` |
+| L2 Depth ±1%/±2%, OBI & Spread | `1%:0.70x · 2%:0.67x · Spr:0.0017bps · OBI:-17.7%` | `16,Macro` | `OK` |
+| Tactical 7D / Session 24H VP | `7D:$61,469.03/$59,886.77/$59,034.78 | 24H:$59,652.79/$59,457.51/$58,806.57` | `1,11` | `OK` |
 | 30D VA Pos% & Dist to VAL | `BIMODAL — DATA UNAVAILABLE` | `1` | `UNAVAILABLE` |
-| SLSP Support / Resistance | `Sup:$57,738.53 | Res:$59,006.31` | `13` | `OK` |
+| SLSP Support / Resistance | `Sup:$59,962.26 | Res:$61,132.86` | `13` | `OK` |
 
 ## 3. DERIVATIVES, OPTIONS & LIQUIDATIONS
 | Metric | Value | Source Tabs | Status |
 |---|---|---|---|
-| BN Open Interest (BTC / USD) | `101,324 BTC ($5.97B)` | `0,1,4,15,17` | `OK` |
-| Cross-Exch Perp OI & Funding | `170,089 BTC ($10.02B) · F:+0.0017% [BN+BYB+OKX 3/3]` | `Macro,15` | `OK` |
-| Hyperliquid Perp OI & Funding | `36,240 BTC ($2.13B) · F:+0.0040% [HL DEX]` | `Macro,15` | `OK` |
-| OI Δ% (15m/1h/4h/24h) & Quad | `+0.13%/+0.14%/+1.32%/+2.58% | NEUTRAL_CHURN` | `1,4,8,11,12,15,17` | `OK` |
-| Funding 8H% / Ann% / 90D Pct | `+0.0028% (+3.0%/yr) · 90D Pct:16.7%` | `0,4,9,11,15,16,19,20` | `OK` |
-| Perp Basis ($ / Ann %) | `-31.9$ (-0.054% | Carry:+2.40%/yr)` | `1,4` | `OK` |
-| 5m Taker L/S & Top/Glb Acct | `5m:1.173 (Δ:+1.0) | Top:2.13(68L) · Glb:3.10` | `1,2,15,16` | `OK` |
-| Options OI & Put/Call (Deribit) | `P/C:0.809 · TotOI:343,273 BTC` | `Macro,19` | `OK` |
-| Options IV Term & Skew (Deribit) | `F:54.8% · B:47.6% · 25dSk:+7.1%` | `Macro,6,19` | `OK` |
-| Vol: DVOL, RV20, GK & BBW% | `DVOL:55.1 · RV20:43.6% · GK:49.7% · BBW:86% · Sk20:-0.51` | `0,4,6,16,19` | `OK` |
-| Upper / Lower Liq Magnet | `Up:$76,334.44 | Dn:$57,839.80` | `0,2,13,17` | `OK` |
+| BN Open Interest (BTC / USD) | `99,256 BTC ($5.93B)` | `0,1,4,15,17` | `OK` |
+| Cross-Exch Perp OI & Funding | `167,292 BTC ($10.01B) · F:+0.0053% [BN+BYB+OKX 3/3]` | `Macro,15` | `OK` |
+| Hyperliquid Perp OI & Funding | `40,086 BTC ($2.41B) · F:+0.0100% [HL DEX]` | `Macro,15` | `OK` |
+| OI Δ% (15m/1h/4h/24h) & Quad | `+0.38%/+0.32%/-1.68%/+0.28% | LEVERAGED_LONG_EXPANSION (Price Up / OI Up)` | `1,4,8,11,12,15,17` | `OK` |
+| Funding 8H% / Ann% / 90D Pct | `+0.0063% (+6.9%/yr) · 90D Pct:16.7%` | `0,4,9,11,15,16,19,20` | `OK` |
+| Perp Basis ($ / Ann %) | `-20.8$ (-0.035% | Carry:+6.50%/yr)` | `1,4` | `OK` |
+| 5m Taker L/S & Top/Glb Acct | `5m:1.856 (Δ:+404.9) | Top:2.16(68L) · Glb:3.26` | `1,2,15,16` | `OK` |
+| Options OI & Put/Call (Deribit) | `P/C:0.808 · TotOI:343,287 BTC` | `Macro,19` | `OK` |
+| Options IV Term & Skew (Deribit) | `F:52.7% · B:46.9% · 25dSk:+7.8%` | `Macro,6,19` | `OK` |
+| Vol: DVOL, RV20, GK & BBW% | `DVOL:53.9 · RV20:44.6% · GK:52.0% · BBW:86% · Sk20:-0.55` | `0,4,6,16,19` | `OK` |
+| Upper / Lower Liq Magnet | `Up:$76,334.44 | Dn:$58,959.73` | `0,2,13,17` | `OK` |
 | Magnet Ratios & LSCE | `Imm:1.81x · Ladder:1.38x · Pull:0.55x · LSCE:UNTESTED` | `13,17` | `OK` |
-| Modeled Liq Ladder (10x-100x) | `Up[10x:$64,790.00($72M) / 25x:$61,256.00($96M) / 50-100x:$59,489.00($194M)] | Dn[100x:$58,311.00($350M) / 25x:$56,544.00($361M) / 10x:$53,010.00($253M)] [Modeled] (L/S:global_account_ls_ratio)` | `17` | `OK` |
+| Modeled Liq Ladder (10x-100x) | `Up[10x:$66,044.51($72M) / 25x:$62,442.08($95M) / 50-100x:$60,640.86($194M)] | Dn[100x:$59,440.06($350M) / 25x:$57,638.84($365M) / 10x:$54,036.41($255M)] [Modeled] (L/S:global_account_ls_ratio)` | `17` | `OK` |
 | Liquidations (1H / 24H) & Flush | `DATA UNAVAILABLE` | `0,8,12,13` | `UNAVAILABLE` |
 
 ## 4. ON-CHAIN, ETF & STABLECOIN FLOWS
@@ -85,8 +85,8 @@
 | Stablecoin Net Issuance (7D/30D) | `7D:-0.40B · 30D:-8.83B` | `Macro` | `OK` |
 | US Spot ETF Flow (Farside 1D/3D) | `1D:-$389.0M | 3D:-$1.07B | 5D:-$2.31B` | `2,13` | `OK` |
 | US ETF Tape Proxy (IBIT+FBTC) | `1DVol:$1.73B · 5D:-$2.21B [PROXY]` | `Macro,2,13` | `PROXY` |
-| Power-Law Fair & ATH DD% | `$151,116.46 (-61.0%) | DD:-53.3%` | `3` | `OK` |
-| MTF MACD (1D / 1H Status) | `1D=positive_slope (1D Trend Active) | 1H=negative_slope / NEUTRAL` | `13,16,18` | `OK` |
+| Power-Law Fair & ATH DD% | `$151,124.92 (-60.3%) | DD:-52.4%` | `3` | `OK` |
+| MTF MACD (1D / 1H Status) | `1D=positive_slope (1D Trend Active) | 1H=positive_slope CROSS` | `13,16,18` | `OK` |
 
 ## 5. MACRO, CREDIT & US LIQUIDITY
 | Metric | Value | Source Tabs | Status |
@@ -99,19 +99,19 @@
 | S&P 500 / Nasdaq (1D%) | `SPX:7,297 (+1.60%) | NDX:24,130` | `3,13` | `OK` |
 | VIX / Brent Crude (BZ=F) | `VIX:23.81 | Brent:$90.84` | `3,13` | `OK` |
 | BTC-SPX Corr (20D / 60D) | `20D:+0.58 | 60D:+0.77` | `3` | `OK` |
-| Fear & Greed / BTC Dom% | `F&G:11 (Extreme Fear) | Dom:58.50%` | `3,13` | `OK` |
-| USD Macro Calendar (High) | `Average Hourly Earnings m/m (in 120.3h Fc:0.3%) | Non-Farm Employment Change (in 120.3h Fc:92K) (+1 more)` | `Macro` | `OK` |
+| Fear & Greed / BTC Dom% | `F&G:11 (Extreme Fear) | Dom:57.80%` | `3,13` | `OK` |
+| USD Macro Calendar (High) | `Average Hourly Earnings m/m (in 118.8h Fc:0.3%) | Non-Farm Employment Change (in 118.8h Fc:92K) (+1 more)` | `Macro` | `OK` |
 | Manual Context Overrides | `Legacy_200D_Veto_Override: IGNORED (Tab1_Flag=True) · Filter=NONE_SIGNIFICANT` | `2,13` | `OK` |
 
 ## 6. QUANT FEATURES, FEED HEALTH & ARCHIVE
 | Metric | Value | Source Tabs | Status |
 |---|---|---|---|
-| Rough Path Lévy (A_SP / MM) | `4H A_SP:-0.7034 | MM PriceFlow:+0.6341 · Rough:3.180` | `5,19` | `OK` |
-| Hurst / Kalman Vel / FracDiff | `H:0.592 · KVel:-5.60 · d:0.20` | `5,6` | `OK` |
-| Hilbert Cycle / TD9 / TellTale | `Cyc:36.0b · TD(1H/4H):2/3 · RV(15m/5m):0.27/N/A` | `5,9,13` | `OK` |
-| VCR 72H & TSFM Disp% | `VCR:6.86 | Disp:1.28%` | `6` | `OK` |
-| Open FVGs & Sweep FSM | `FVGs:6 | FSM:None (0/12)` | `1,8` | `OK` |
-| WebSocket Feeds & Warmup | `Spot:SYNC (no tick) | Perp:SYNC (no tick) | CB:SYNC (12s ago) | Warm:YES` | `Live Feeds` | `STALE` |
+| Rough Path Lévy (A_SP / MM) | `4H A_SP:-0.7034 | MM PriceFlow:-0.7411 · Rough:9.420` | `5,19` | `OK` |
+| Hurst / Kalman Vel / FracDiff | `H:0.456 · KVel:-5.80 · d:0.20` | `5,6` | `OK` |
+| Hilbert Cycle / TD9 / TellTale | `Cyc:26.0b · TD(1H/4H):3/1 · RV(15m/5m):1.41/N/A` | `5,9,13` | `OK` |
+| VCR 72H & TSFM Disp% | `VCR:4.84 | Disp:1.28%` | `6` | `OK` |
+| Open FVGs & Sweep FSM | `FVGs:4 | FSM:None (0/12)` | `1,8` | `OK` |
+| WebSocket Feeds & Warmup | `Spot:SYNC (no tick) | Perp:SYNC (no tick) | CB:SYNC (11s ago) | Warm:YES` | `Live Feeds` | `STALE` |
 | Spot Klines (1W/1D/4H/1H/15m) | `1W:100 1D:500 bars · 11-29 00:00 UTC | 4H:500 1H:720 15m:240` | `All Tabs` | `OK` |
 | Perp Klines / Est. Excluded | `1D:101 · 1H:720 · 15m:240 (Excl=399)` | `1,4,11,15,19` | `OK` |
 | Closed 4H Anchor (Tab 19/20) | `2026-11-29 12:00:00 UTC` | `18,19,20` | `OK` |
@@ -131,9 +131,9 @@
 ### 7A. 500-BAR MARKET STRUCTURE & HISTORICAL S/R ZONES (`1D / 4H / 1H`)
 | TF (Bars) | Swing Structure | Last Swing Pivots | Latest BOS | Resistance Zones (Above Spot) | Support Zones (Below Spot) |
 |---|---|---|---|---|---|
-| `1D (499)` | `DOWNTREND (LH/LL)` | `SH:$81,196.01 (11-04) · SL:$55,130.00 (11-21)` | `BOS Down < $79,800.00 (10-29)` | `$59,130.91 (1x), $60,000.00 (1x), $62,440.17 (3x)` | `$57,957.60 (2x), $55,130.00 (1x)` |
+| `1D (499)` | `DOWNTREND (LH/LL)` | `SH:$81,196.01 (11-04) · SL:$55,130.00 (11-21)` | `BOS Down < $79,800.00 (10-29)` | `$62,440.17 (3x), $65,182.19 (5x), $67,124.15 (2x)` | `$59,130.91 (1x), $57,957.60 (2x), $55,130.00 (1x)` |
 | `4H (499)` | `UPTREND (HH/HL)` | `SH:$62,248.91 (11-27 08:00) · SL:$58,792.37 (11-27 12:00)` | `BOS Up > $61,622.38 (11-27 04:00)` | `$61,985.07 (4x), $63,620.51 (2x), $64,603.12 (1x)` | `$58,792.37 (1x), $57,300.38 (1x), $55,130.00 (1x)` |
-| `1H (500)` | `MIXED (LH/HL)` | `SH:$59,647.05 (11-29 07:00) · SL:$59,126.73 (11-29 01:00)` | `BOS Down < $59,126.73 (11-29 08:00)` | `$59,231.83 (9x), $60,542.26 (10x), $61,916.41 (10x)` | `$57,539.36 (2x), $55,130.00 (1x)` |
+| `1H (500)` | `MIXED (LH/HL)` | `SH:$59,647.05 (11-29 07:00) · SL:$59,126.73 (11-29 01:00)` | `BOS Up > $59,647.05 (11-29 13:00)` | `$60,542.26 (10x), $61,916.41 (10x), $62,639.52 (1x)` | `$59,231.83 (9x), $57,539.36 (2x), $55,130.00 (1x)` |
 
 ### 7B. RECENT CLOSED KLINES — OHLCV PRICE ACTION (`1D`×7, `4H`×12, `1H`×12)
 **1D Closed Candles (Last 7 of 499 available, Newest First):**
@@ -166,6 +166,7 @@
 **1H Closed Candles (Last 12 of 719 available, Newest First):**
 | Open Time (UTC) | Open | High | Low | Close | Chg% | Vol (BTC) |
 |---|---|---|---|---|---|---|
+| `2026-11-29 13:00` | `$58,962.70` | `$60,102.51` | `$58,862.00` | `$59,678.33` | `+1.21%` | `2,176` |
 | `2026-11-29 12:00` | `$59,092.23` | `$59,173.64` | `$58,700.02` | `$58,962.70` | `-0.22%` | `957` |
 | `2026-11-29 11:00` | `$58,513.87` | `$59,206.81` | `$58,495.82` | `$59,092.23` | `+0.99%` | `928` |
 | `2026-11-29 10:00` | `$58,644.55` | `$58,654.80` | `$58,237.00` | `$58,513.88` | `-0.22%` | `773` |
@@ -177,25 +178,24 @@
 | `2026-11-29 04:00` | `$59,293.03` | `$59,361.25` | `$59,263.24` | `$59,332.37` | `+0.07%` | `155` |
 | `2026-11-29 03:00` | `$59,352.00` | `$59,433.56` | `$59,246.01` | `$59,293.03` | `-0.10%` | `166` |
 | `2026-11-29 02:00` | `$59,247.64` | `$59,407.33` | `$59,234.17` | `$59,352.01` | `+0.18%` | `207` |
-| `2026-11-29 01:00` | `$59,242.15` | `$59,280.88` | `$59,126.73` | `$59,247.65` | `+0.01%` | `172` |
 
 ### 7C. MODELED LIQUIDATION LADDER (`10x-100x`) & USD MACRO CALENDAR
 **6-Tier Modeled Liquidation Ladder (`global_account_ls_ratio`):**
 | Tier | Side | Level ($) | Dist% | Est Pool ($M) |
 |---|---|---|---|---|
-| `10x Shorts` | `UPPER` | `$64,790.00` | `+10.00%` | `$71.6M` |
-| `25x Shorts` | `UPPER` | `$61,256.00` | `+4.00%` | `$95.5M` |
-| `50-100x Shorts` | `UPPER` | `$59,489.00` | `+1.00%` | `$193.8M` |
-| `100x Longs` | `LOWER` | `$58,311.00` | `-1.00%` | `$350.0M` |
-| `25x Longs` | `LOWER` | `$56,544.00` | `-4.00%` | `$361.0M` |
-| `10x Longs` | `LOWER` | `$53,010.00` | `-10.00%` | `$252.7M` |
+| `10x Shorts` | `UPPER` | `$66,044.51` | `+10.00%` | `$71.5M` |
+| `25x Shorts` | `UPPER` | `$62,442.08` | `+4.00%` | `$95.3M` |
+| `50-100x Shorts` | `UPPER` | `$60,640.86` | `+1.00%` | `$193.8M` |
+| `100x Longs` | `LOWER` | `$59,440.06` | `-1.00%` | `$350.0M` |
+| `25x Longs` | `LOWER` | `$57,638.84` | `-4.00%` | `$364.8M` |
+| `10x Longs` | `LOWER` | `$54,036.41` | `-10.00%` | `$255.4M` |
 
 **Upcoming USD High-Impact Macro Events (`-60m` to `+7d`):**
 | Event | Time (UTC) | Countdown | Forecast | Previous |
 |---|---|---|---|---|
-| `Average Hourly Earnings m/m` | `2026-12-04T13:30:00Z` | `in 120.3h` | `0.3%` | `0.4%` |
-| `Non-Farm Employment Change` | `2026-12-04T13:30:00Z` | `in 120.3h` | `92K` | `165K` |
-| `Unemployment Rate` | `2026-12-04T13:30:00Z` | `in 120.3h` | `4.1%` | `4.1%` |
+| `Average Hourly Earnings m/m` | `2026-12-04T13:30:00Z` | `in 118.8h` | `0.3%` | `0.4%` |
+| `Non-Farm Employment Change` | `2026-12-04T13:30:00Z` | `in 118.8h` | `92K` | `165K` |
+| `Unemployment Rate` | `2026-12-04T13:30:00Z` | `in 118.8h` | `4.1%` | `4.1%` |
 
 ## 8. METRIC FORMULA LEGEND & CORTEX DIBSE BIDIRECTIONAL PROTOCOL
 - **Rough Path Lévy (`4H A_SP`)**: Lévy signed area over 6 closed 4H bars (`> 0`: Spot path leads price markup; `< 0`: Spot path lags price / distribution).
